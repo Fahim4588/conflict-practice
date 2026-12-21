@@ -5,10 +5,10 @@
 ###### **Starters**
 
 
-Chicken Soup - 130 BDT
-Vegetable Spring Rolls - 170 BDT
-Fish Fingers - 250 BDT
-Garlic Bread - 90 BDT
+Chicken Soup - 131 BDT
+Vegetable Spring Rolls - 171 BDT
+Fish Fingers - 251 BDT
+Garlic Bread - 91 BDT
 
 
 
@@ -16,15 +16,15 @@ Garlic Bread - 90 BDT
 
 ###### **Main Course**
 
-Chicken Biryani - 280 BDT
+Chicken Biryani - 281 BDT
 
-Beef Tehari - 300 BDT
+Beef Tehari - 301 BDT
 
-Grilled Chicken - 350 BDT
+Grilled Chicken - 351 BDT
 
-Mutton Rezala - 420 BDT
+Mutton Rezala - 421 BDT
 
-Vegetable Fried Rice - 220 BDT
+Vegetable Fried Rice - 221 BDT
 
 
 
@@ -32,13 +32,13 @@ Vegetable Fried Rice - 220 BDT
 
 ###### **Desserts**
 
-Firni - 90 BDT
+Firni - 91 BDT
 
-Rasmalai - 120 BDT
+Rasmalai - 121 BDT
 
-Chocolate Brownie - 150 BDT
+Chocolate Brownie - 151 BDT
 
-Ice Cream (2 scoops) - 130 BDT
+Ice Cream (2 scoops) - 131 BDT
 
 
 
@@ -46,11 +46,11 @@ Ice Cream (2 scoops) - 130 BDT
 
 ###### **Drinks**
 
-Mango Lassi - 120 BDT
+Mango Lassi - 121BDT
 
-Fresh Lime Soda - 100 BDT
+Fresh Lime Soda - 101 BDT
 
-Cold Coffee - 100 BDT
+Cold Coffee - 101 BDT
 
-Mineral Water - 20 BDT
+Mineral Water - 21 BDT
 
