@@ -4,13 +4,11 @@
 
 ###### **Starters**
 
+
 Chicken Soup - 130 BDT
-
 Vegetable Spring Rolls - 170 BDT
-
 Fish Fingers - 250 BDT
-
-Garlic Bread - 100 BDT
+Garlic Bread - 90 BDT
 
 
 
