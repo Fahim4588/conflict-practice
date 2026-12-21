@@ -48,11 +48,11 @@ Ice Cream (2 scoops) - 130 BDT
 
 ###### **Drinks**
 
-Mango Lassi - 110 BDT
+Mango Lassi - 120 BDT
 
-Fresh Lime Soda - 80 BDT
+Fresh Lime Soda - 100 BDT
 
-Cold Coffee - 140 BDT
+Cold Coffee - 100 BDT
 
-Mineral Water - 30 BDT
+Mineral Water - 20 BDT
 
