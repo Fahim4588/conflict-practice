@@ -54,5 +54,5 @@ Fresh Lime Soda - 80 BDT
 
 Cold Coffee - 140 BDT
 
-Mineral Water - 30 BDT
+Mineral Water - 130 BDT
 
