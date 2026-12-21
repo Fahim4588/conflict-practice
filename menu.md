@@ -8,7 +8,7 @@ Chicken Soup - 110 BDT
 
 Vegetable Spring Rolls - 140 BDT
 
-Fish Fingers - 190 BDT
+Fish Fingers - 220 BDT
 
 Garlic Bread - 90 BDT
 
