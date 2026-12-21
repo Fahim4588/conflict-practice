@@ -4,13 +4,13 @@
 
 ###### **Starters**
 
-Chicken Soup - 120 BDT
+Chicken Soup - 110 BDT
 
-Vegetable Spring Rolls - 150 BDT
+Vegetable Spring Rolls - 140 BDT
 
-Fish Fingers - 200 BDT
+Fish Fingers - 190 BDT
 
-Garlic Bread - 100 BDT
+Garlic Bread - 90 BDT
 
 
 
