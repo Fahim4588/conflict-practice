@@ -53,3 +53,8 @@ Fresh Lime Soda - 101 BDT
 Cold Coffee - 101 BDT
 
 Mineral Water - 20 BDT
+
+
+###### **Exclusive***
+
+Chef's Special - 450 BDT
