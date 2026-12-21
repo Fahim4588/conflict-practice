@@ -1,4 +1,4 @@
-##### **Spice Garden Restaurant Menu**
+A#A#### **Spice Garden Restaurant Menu**
 
 
 
@@ -12,7 +12,7 @@ Garlic Bread - 91 BDT
 
 
 
-
+OA
 
 ###### **Main Course**
 
@@ -32,18 +32,18 @@ Vegetable Fried Rice - 221 BDT
 
 ###### **Desserts**
 
-Firni - 91 BDT
+Firni - 80 BDT
 
-Rasmalai - 121 BDT
+Rasmalai - 150 BDT
 
-Chocolate Brownie - 151 BDT
+Chocolate Brownie - 125 BDT
 
-Ice Cream (2 scoops) - 131 BDT
-
-
+Ice Cream (2 scoops) - 100 BDT
 
 
 
+
+OB
 ###### **Drinks**
 
 Mango Lassi - 121BDT
@@ -52,5 +52,4 @@ Fresh Lime Soda - 101 BDT
 
 Cold Coffee - 101 BDT
 
-Mineral Water - 21 BDT
-
+Mineral Water - 20 BDT
