@@ -4,12 +4,18 @@
 
 ###### **Starters**
 
+<<<<<<< HEAD
 Chicken Soup - 110 BDT
 
 Vegetable Spring Rolls - 140 BDT
 
-Fish Fingers - 220 BDT
+Fish Fingers - 120 BDT
+=======
+>>>>>>> 1b9295f2a47f28083d3ec82624857d9e38f8bcaf
 
+Chicken Soup - 130 BDT
+Vegetable Spring Rolls - 170 BDT
+Fish Fingers - 250 BDT
 Garlic Bread - 90 BDT
 
 
@@ -48,11 +54,11 @@ Ice Cream (2 scoops) - 130 BDT
 
 ###### **Drinks**
 
-Mango Lassi - 110 BDT
+Mango Lassi - 120 BDT
 
-Fresh Lime Soda - 80 BDT
+Fresh Lime Soda - 100 BDT
 
-Cold Coffee - 140 BDT
+Cold Coffee - 100 BDT
 
-Mineral Water - 30 BDT
+Mineral Water - 20 BDT
 
