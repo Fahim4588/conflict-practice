@@ -40,12 +40,12 @@ Rasmalai - 150 BDT
 
 Chocolate Brownie - 125 BDT
 
-Ice Cream (2 scoops) - 110 BDT
+Ice Cream (2 scoops) - 100 BDT
 
 
 
 
-
+OB
 ###### **Drinks**
 
 Mango Lassi - 120 BDT
