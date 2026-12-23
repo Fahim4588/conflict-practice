@@ -5,6 +5,7 @@ A#A#### **Spice Garden Restaurant Menu**
 ###### **Starters**
 
 
+
 Chicken Soup - 131 BDT
 Vegetable Spring Rolls - 171 BDT
 Fish Fingers - 251 BDT
@@ -32,18 +33,20 @@ Vegetable Fried Rice - 221 BDT
 
 ###### **Desserts**
 
-Firni - 80 BDT
+Firni - 100 BDT
 
-Rasmalai - 150 BDT
+Rasmalai - 100 BDT
 
-Chocolate Brownie - 125 BDT
+Chocolate Brownie - 150 BDT
 
-Ice Cream (2 scoops) - 100 BDT
+Ice Cream (2 scoops) - 80 BDT
+
 
 
 
 
 OB
+
 ###### **Drinks**
 
 Mango Lassi - 121BDT
@@ -55,6 +58,8 @@ Cold Coffee - 101 BDT
 Mineral Water - 20 BDT
 
 
-###### **Exclusive***
+
+###### **Exclusive**\*
 
 Chef's Special - 450 BDT
+
